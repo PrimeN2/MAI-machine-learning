@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+
+# Данные третьей работы хранятся в hw3/clustering-data.zip.
+/hw3/clustering-data/
